@@ -28,9 +28,9 @@ Treasurer:
 * prepare audited financials (if applicable)
 * prepare and submit 990s to the IRS each may
 
-# What has been happening
+# Unofficial Happenings
 
-What ELO used to do:
+## What ELO used to do:
 
 **Individual Member Management**
 * monitor gmail for new members; perform [[new member tasks]]
@@ -134,7 +134,7 @@ What ELO used to do:
 * add new software
 * gradually updating site functionality
 
-What ELO will continue to do:
+## What ELO will continue to do:
 
 **Scoping Buddy**
 
