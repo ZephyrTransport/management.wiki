@@ -17,7 +17,7 @@ Secretary:
 * manages and certifies elections
 * take or assign minute compilation duties
 * certifies board minutes
-* maintain corporate minute book
+* maintain corporate minute book, including conflict of interest acknowledgements
 * maintain bylaws
 
 Treasurer:
