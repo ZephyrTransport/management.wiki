@@ -1,3 +1,8 @@
+[**Event Creation**](#Event_Creation)
+[**Promotion**](#Promotion)
+[**Event_Execution**](#Event_Execution)
+[**Post-Event Followup**](#Post-Event_Followup)
+
 # Event Creation
 
 ## Develop the event
@@ -74,7 +79,7 @@ Periodically until the event login to the admin zoom account and approve registr
 7. If not in a webinar, wrangle the muting...you can mute people who shouldn't be talking and if necessary "mute all"
 8. Boot people out who are rude or disrespectful
 
-# Event Summary
+# Post-Event Followup
 
 ## Post video to YouTube (if applicable)
 
