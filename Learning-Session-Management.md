@@ -1,9 +1,9 @@
 **Learning Session Planning Stages**
 
-1. [**Event Creation**](#Event_Creation)   
-1. [**Promotion**](#Promotion)  
-1. [**Event Execution**](#Event_Execution)  
-1. [**Post-Event Followup**](#Post_Event_Followup)  
+1. [**Event Creation**](#event-creation)   
+1. [**Promotion**](#promotion)  
+1. [**Event Execution**](#event-execution)  
+1. [**Post-Event Followup**](#post-event-followup)  
 
 # Event Creation
 
@@ -91,9 +91,19 @@
 
 ### Conduct a tech test
 
+No later than 2 days before the session, schedule a tech test in Zoom with the Organizer and if possible, all presenters.
+Things to cover during the meeting include: 
+
+- general zoom features, 
+- decisions about who will be responsible for what during the session (at least one person should be responsible for monitoring the chat box),
+- confirm speaking order, 
+- determine any changes to the zoom settings and any things that could be set up in advance such as polls, breakout rooms, etc. 
+- make sure screen sharing works for people who will be presenting   
+- if have time, practice the presentations. 
+
 ### Adjust Zoom settings based on tech test
 
-
+i.e. polls, q&a availability, chat settings, etc.
 
 ### Write post-event email (if doing a webinar)
 
